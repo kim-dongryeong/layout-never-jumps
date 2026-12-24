@@ -1,0 +1,118 @@
+---
+layout: null
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Layout Never Jumps: your Mac windows stay where you put them</title>
+<meta name="description" content="A menu bar app for Mac that puts every window back after sleep, on every Desktop and every monitor.">
+<meta property="og:title" content="Layout Never Jumps: your Mac windows stay where you put them">
+<meta property="og:description" content="Puts every window back after sleep, on every Desktop and every monitor.">
+<meta property="og:image" content="https://kimdongryeong.kr/layout-never-jumps/docs/img/viewer.png">
+<link rel="canonical" href="https://kimdongryeong.kr/layout-never-jumps/">
+<link rel="icon" href="docs/img/AppIcon.png">
+<style>
+:root{--bg:#fff;--fg:#141a28;--mut:#566076;--line:#dfe4ee;--soft:#f3f6fc;--acc:#2456c4;--on:#fff;--screen:#e6ecf8;--bezel:#8b95aa}
+@media(prefers-color-scheme:dark){:root{--bg:#10131b;--fg:#e8ecf5;--mut:#a3acbf;--line:#282f3e;--soft:#181d28;--acc:#8ab0ff;--on:#0b1830;--screen:#1d2433;--bezel:#5b657b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main,footer{max-width:960px;margin:auto;padding:0 20px}
+header{text-align:center;padding:56px 0 30px}
+h1{font-size:clamp(32px,6vw,50px);line-height:1.12;letter-spacing:-.02em;margin:16px 0 12px;text-wrap:balance}
+h2{font-size:27px;letter-spacing:-.01em;margin:64px 0 18px}
+h3{margin:0 0 4px;font-size:18px}
+p{margin:0 0 14px}.mut{color:var(--mut)}
+.lead{font-size:20px;color:var(--mut);max-width:640px;margin:0 auto 26px}
+.btn{display:inline-block;background:var(--acc);color:var(--on);font-weight:650;font-size:20px;padding:15px 34px;border-radius:12px;text-decoration:none}
+.btn:hover{filter:brightness(1.1)}.btn:focus-visible,a:focus-visible{outline:3px solid var(--fg);outline-offset:3px}
+.under{margin:12px 0 0;font-size:15px;color:var(--mut)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
+figure{margin:0}figcaption{text-align:center;font-size:15px;color:var(--mut);margin-top:10px}
+.demo{display:block;width:100%;max-width:760px;height:auto;margin:auto}
+.shot{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line)}
+.mon{fill:var(--screen);stroke:var(--bezel);stroke-width:4}
+.stand{fill:var(--bezel)}
+.w rect:first-child{fill:#fff;stroke:rgba(20,30,60,.25)}
+/* Each window: in place, thrown onto the laptop, then back in place. */
+.w{animation:jump 8s cubic-bezier(.3,.9,.3,1) infinite}
+@keyframes jump{0%,24%{transform:none}30%,54%{transform:var(--to)}62%,100%{transform:none}}
+.cap{font:600 17px -apple-system,BlinkMacSystemFont,sans-serif;fill:var(--mut);text-anchor:middle}
+.c1{animation:c1 8s infinite}.c2{animation:c2 8s infinite;opacity:0}
+@keyframes c1{0%,26%{opacity:1}28%,58%{opacity:0}60%,100%{opacity:1}}
+@keyframes c2{0%,26%{opacity:0}28%,58%{opacity:1}60%,100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.w,.c1,.c2{animation:none}}
+a{color:var(--acc)}ol{padding-left:22px}li{margin-bottom:6px}
+footer{border-top:1px solid var(--line);margin-top:64px;padding-top:22px;padding-bottom:44px;font-size:15px}
+footer a{margin-right:18px}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="docs/img/AppIcon.png" width="96" height="96" alt="">
+  <h1>Your Mac windows stay where you put them</h1>
+  <p class="lead">You come back to your Mac, the monitors wake up, and every window has jumped somewhere else. Layout Never Jumps puts them all back.</p>
+  <a class="btn" id="dl" href="https://github.com/kim-dongryeong/layout-never-jumps/releases/latest">Download for Mac</a>
+  <p class="under"><span id="ver"></span>Free download. macOS 13 or later, Apple Silicon and Intel. Notarized by Apple.</p>
+</header>
+
+<svg class="demo" viewBox="0 0 760 400" role="img" aria-label="Windows on two monitors jump into a pile on the laptop, then return to their places">
+  <rect class="stand" x="225" y="222" width="50" height="22"/><rect class="mon" x="80" y="20" width="340" height="204" rx="8"/>
+  <rect class="mon" x="436" y="20" width="150" height="250" rx="8"/><rect class="stand" x="491" y="270" width="40" height="18"/>
+  <rect class="mon" x="600" y="238" width="150" height="98" rx="6"/><rect class="stand" x="586" y="336" width="172" height="8" rx="4"/>
+  <g class="w" style="--to:translate(567px,231px) scale(.45)"><g transform="translate(92,34)"><rect width="170" height="176" rx="6"/><rect width="170" height="16" rx="6" fill="#ffcc4d"/></g></g>
+  <g class="w" style="--to:translate(496px,230px) scale(.6)"><g transform="translate(274,34)"><rect width="134" height="82" rx="6"/><rect width="134" height="16" rx="6" fill="#73d9a6"/></g></g>
+  <g class="w" style="--to:translate(476px,199px) scale(.6)"><g transform="translate(274,128)"><rect width="134" height="82" rx="6"/><rect width="134" height="16" rx="6" fill="#8ab0ff"/></g></g>
+  <g class="w" style="--to:translate(426px,249px) scale(.55)"><g transform="translate(448,34)"><rect width="126" height="106" rx="6"/><rect width="126" height="16" rx="6" fill="#ff808c"/></g></g>
+  <g class="w" style="--to:translate(370px,188px) scale(.55)"><g transform="translate(448,152)"><rect width="126" height="104" rx="6"/><rect width="126" height="16" rx="6" fill="#c79bf2"/></g></g>
+  <text class="cap c1" x="380" y="384">Every window in its place</text>
+  <text class="cap c2" x="380" y="384">The monitors slept, and macOS moved everything</text>
+</svg>
+
+<h2>Set it up once, then forget about it</h2>
+<div class="cols">
+  <div><h3>It remembers for you</h3><p class="mut">It checks your layout every minute and saves it when something changed. Each monitor arrangement has its own saves.</p></div>
+  <div><h3>It puts windows back</h3><p class="mut">After you wake or unlock your Mac, windows that jumped return to their place and size. When it is done, there is a little confetti. You can turn that off.</p></div>
+  <div><h3>It covers every Desktop</h3><p class="mut">Windows on your other Desktops go back too, without your screen flipping through them one by one.</p></div>
+</div>
+
+<h2>Plugged in a different monitor?</h2>
+<p>When your monitors change, it shows the layouts you saved with that same arrangement and asks which one you want. If you would rather not be asked, let it restore the newest one by itself, or do nothing.</p>
+
+<h2>See every saved layout</h2>
+<figure>
+  <img class="shot" loading="lazy" src="docs/img/viewer.png" width="2000" height="1456" alt="The viewer: a list of saved layouts on the left, a drawing of three monitors and their windows on the right, moved windows outlined in red">
+  <figcaption>The viewer with sample data. Red outlines show the windows that moved between two saves.</figcaption>
+</figure>
+<p style="margin-top:18px">Look back through your layouts, keep favorites, and restore any that fits the monitors you have now. Did not like a restore? Undo it.</p>
+
+<h2>Getting started</h2>
+<ol>
+  <li>Open the downloaded file and double-click Layout Never Jumps. It installs itself.</li>
+  <li>Allow <strong>Accessibility</strong> when it asks. macOS lets an app move other apps’ windows only with this permission. The app shows you each step.</li>
+  <li>That’s it. It sits in the menu bar and starts saving your layout.</li>
+</ol>
+
+<h2>Good to know</h2>
+<p>Layout Never Jumps asks for one permission, Accessibility. It does not record your screen or read what you type. Saved layouts include app names and window titles, and they are kept on your Mac. The app goes online only to check for updates.</p>
+<p>A few windows cannot be moved by any app, so those stay where macOS puts them. The app is in English and Korean. Its source code is not public.</p>
+</main>
+<footer>
+  <a href="https://github.com/kim-dongryeong/layout-never-jumps/releases">All versions</a>
+  <a href="https://github.com/kim-dongryeong/layout-never-jumps/issues">Report a problem</a>
+  <a href="EULA.html">License</a>
+  <a href="/">Kim Dongryeong</a>
+</footer>
+<script>
+// The update feed always lists the newest version, so the button never goes stale.
+fetch("appcast.xml").then(r=>r.ok?r.text():Promise.reject()).then(t=>{
+  const x=new DOMParser().parseFromString(t,"text/xml"),e=x.querySelector("enclosure"),u=e&&e.getAttribute("url");
+  if(!u||!u.startsWith("https://github.com/kim-dongryeong/layout-never-jumps/releases/download/"))return;
+  document.getElementById("dl").href=u;
+  document.getElementById("ver").textContent="Version "+x.querySelector("item > title").textContent+". ";
+}).catch(()=>{});
+</script>
+</body>
+</html>
