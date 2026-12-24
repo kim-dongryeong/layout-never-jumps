@@ -38,32 +38,38 @@ e. use the Software in any way that violates applicable law.
 
 ## 4. Updates
 
-Licensor may provide updates at Licensor's discretion. Updates are governed by this Agreement unless a particular update is
-accompanied by different terms.
+The Software can check for and install updates automatically through its built-in updater. Updates are provided at Licensor's
+discretion and are governed by this Agreement unless a particular update is accompanied by different terms.
 
-## 5. Disclaimer of warranty
+## 5. Third-party and open-source components
+
+The Software includes third-party components that are licensed under their own terms, including the Sparkle update framework.
+Nothing in this Agreement limits your rights, or expands your obligations, under the license of any such component. The applicable
+third-party notices are provided in the THIRD-PARTY-NOTICES file distributed with the Software.
+
+## 6. Disclaimer of warranty
 
 THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE," WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
-THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. THE SOFTWARE MOVES AND RESIZES
-WINDOWS OF OTHER APPLICATIONS; YOU USE IT AT YOUR OWN RISK.
+THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. YOU USE THE SOFTWARE AT YOUR OWN
+RISK.
 
-## 6. Limitation of liability
+## 7. Limitation of liability
 
 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, LICENSOR WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL,
 OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF DATA, PROFITS, OR BUSINESS, ARISING OUT OF OR RELATED TO THE SOFTWARE OR THIS AGREEMENT,
 EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. LICENSOR'S TOTAL AGGREGATE LIABILITY UNDER THIS AGREEMENT WILL NOT EXCEED THE
 AMOUNT YOU PAID FOR THE SOFTWARE. Some jurisdictions do not allow certain of these limitations, so some may not apply to you.
 
-## 7. Termination
+## 8. Termination
 
 This Agreement is effective until terminated. It terminates automatically if you breach it. On termination, you must stop using
-the Software and delete all copies. Sections 2, 3, 5, 6, and 8 survive termination.
+the Software and delete all copies. Sections 2, 3, 6, 7, and 9 survive termination.
 
-## 8. Governing law
+## 9. Governing law
 
 This Agreement is governed by the laws of the Republic of Korea, without regard to its conflict-of-laws rules.
 
-## 9. Entire agreement; changes
+## 10. Entire agreement; changes
 
 This Agreement is the entire agreement between you and Licensor regarding the Software and supersedes any prior understanding.
 Licensor may update this Agreement for future versions of the Software; the version distributed with a given release governs that
