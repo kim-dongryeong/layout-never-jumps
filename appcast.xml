@@ -3,6 +3,14 @@
     <channel>
         <title>Layout Never Jumps</title>
         <item>
+            <title>0.6.8</title>
+            <pubDate>Tue, 29 Dec 2026 05:49:12 +0900</pubDate>
+            <sparkle:version>0.6.8</sparkle:version>
+            <sparkle:shortVersionString>0.6.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/kim-dongryeong/layout-never-jumps/releases/download/v0.6.8/LayoutNeverJumps-0.6.8.dmg" sparkle:edSignature="GYaM6QufYDPALNX7crb+wk0SLrBE3YnL1vwa+LbP3gO/Rcg7v8rBXY+hRg5xF728YRz6SewWDX2jpF06mjzqCQ==" length="3600846" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.6.6</title>
             <pubDate>Mon, 28 Dec 2026 15:25:08 +0900</pubDate>
             <sparkle:version>0.6.6</sparkle:version>
