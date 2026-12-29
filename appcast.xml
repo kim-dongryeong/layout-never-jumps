@@ -10,45 +10,5 @@
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/kim-dongryeong/layout-never-jumps/releases/download/v0.6.8/LayoutNeverJumps-0.6.8.dmg" sparkle:edSignature="GYaM6QufYDPALNX7crb+wk0SLrBE3YnL1vwa+LbP3gO/Rcg7v8rBXY+hRg5xF728YRz6SewWDX2jpF06mjzqCQ==" length="3600846" type="application/octet-stream"/>
         </item>
-        <item>
-            <title>0.6.6</title>
-            <pubDate>Mon, 28 Dec 2026 15:25:08 +0900</pubDate>
-            <sparkle:version>0.6.6</sparkle:version>
-            <sparkle:shortVersionString>0.6.6</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/kim-dongryeong/layout-never-jumps/releases/download/v0.6.6/LayoutNeverJumps-0.6.6.dmg" sparkle:edSignature="e4G41IqLhyrkkLUcgnowvEickM9kNaWOhZleRXd9TVQa1a8pNXONzfTKBrd/GfupFvidnwlL/TRfS5f9UyIVCA==" length="3566147" type="application/octet-stream"/>
-        </item>
-        <item>
-            <title>0.6.4</title>
-            <pubDate>Sun, 27 Dec 2026 09:03:23 +0900</pubDate>
-            <sparkle:version>0.6.4</sparkle:version>
-            <sparkle:shortVersionString>0.6.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/kim-dongryeong/layout-never-jumps/releases/download/v0.6.4/LayoutNeverJumps-0.6.4.dmg" sparkle:edSignature="jBX4HPGnVUoPFiC6DiEmwNL3WPhfDanAvXSKASVQmv4aE4dDw4jvBunEjrI2DqDyxOKI5jDIOQEKSdUAxkmMCw==" length="3509083" type="application/octet-stream"/>
-        </item>
-        <item>
-            <title>0.6.3</title>
-            <pubDate>Sun, 27 Dec 2026 00:42:00 +0900</pubDate>
-            <sparkle:version>0.6.3</sparkle:version>
-            <sparkle:shortVersionString>0.6.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/kim-dongryeong/layout-never-jumps/releases/download/v0.6.3/LayoutNeverJumps-0.6.3.dmg" sparkle:edSignature="5LSCnvncZh+5PNvZLX3LjdF17YGJ2X+Ce07qBFAjKZa+laQifoUra4dxZP55B0bJ3j+9z/P/2/Md1L5PQsQiBg==" length="3496769" type="application/octet-stream"/>
-        </item>
-        <item>
-            <title>0.6.2</title>
-            <pubDate>Sat, 26 Dec 2026 14:26:35 +0900</pubDate>
-            <sparkle:version>0.6.2</sparkle:version>
-            <sparkle:shortVersionString>0.6.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/kim-dongryeong/layout-never-jumps/releases/download/v0.6.2/LayoutNeverJumps-0.6.2.dmg" sparkle:edSignature="bppi1PENiXBgRM1UwE85P/BkoTljOeb4+4JL0RKRsGPWKxBTRC4KzYNO9it9tcRHUqaJAdgR56t/BQd36S7lCQ==" length="2425357" type="application/octet-stream"/>
-        </item>
-        <item>
-            <title>0.6.1</title>
-            <pubDate>Thu, 24 Dec 2026 17:03:06 +0900</pubDate>
-            <sparkle:version>0.6.1</sparkle:version>
-            <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/kim-dongryeong/layout-never-jumps/releases/download/v0.6.1/LayoutNeverJumps-0.6.1.dmg" sparkle:edSignature="VAyz0ajbMaQoz9Lo+7bUgyM801aYIVlDODKDraBkmbo1qGHdJSOCmbE64kHIMLbV7Q5YUAukgWZiZujR962kAA==" length="2411735" type="application/octet-stream"/>
-        </item>
     </channel>
 </rss>
